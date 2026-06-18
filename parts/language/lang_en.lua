@@ -876,6 +876,7 @@ C. Gamepad
         ['sprint_10l']=          {"Sprint",            "10L",            "Clear 10 lines!"},
         ['sprint_20l']=          {"Sprint",            "20L",            "Clear 20 lines!"},
         ['sprint_40l']=          {"Sprint",            "40L",            "Clear 40 lines!"},
+        ['eternal_exercise']=    {"Eternal Exercise",  "40L",            "Clear a 40L Sprint with only Techrashes, keeping your stack 12 lines or lower!"},
         ['sprint_100l']=         {"Sprint",            "100L",           "Clear 100 lines!"},
         ['sprint_400l']=         {"Sprint",            "400L",           "Clear 400 lines!"},
         ['sprint_1000l']=        {"Sprint",            "1000L",          "Clear 1,000 lines!"},
